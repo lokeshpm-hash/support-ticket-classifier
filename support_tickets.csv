@@ -1,0 +1,601 @@
+text,category,priority
+ticket 1: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 2: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 3: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 4: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 5: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 6: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 7: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 8: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 9: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 10: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 11: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 12: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 13: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 14: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 15: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 16: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 17: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 18: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 19: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 20: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 21: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 22: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 23: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 24: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 25: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 26: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 27: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 28: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 29: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 30: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 31: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 32: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 33: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 34: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 35: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 36: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 37: i was charged twice for my subscription. this issue is not urgent.,Billing,Low
+ticket 38: my invoice contains an incorrect amount. this issue is not urgent.,Billing,Low
+ticket 39: i need a refund for my recent payment. this issue is not urgent.,Billing,Low
+ticket 40: my payment failed but money was deducted. this issue is not urgent.,Billing,Low
+ticket 41: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 42: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 43: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 44: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 45: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 46: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 47: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 48: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 49: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 50: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 51: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 52: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 53: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 54: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 55: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 56: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 57: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 58: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 59: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 60: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 61: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 62: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 63: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 64: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 65: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 66: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 67: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 68: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 69: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 70: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 71: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 72: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 73: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 74: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 75: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 76: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 77: i was charged twice for my subscription. please resolve this issue soon.,Billing,Medium
+ticket 78: my invoice contains an incorrect amount. please resolve this issue soon.,Billing,Medium
+ticket 79: i need a refund for my recent payment. please resolve this issue soon.,Billing,Medium
+ticket 80: my payment failed but money was deducted. please resolve this issue soon.,Billing,Medium
+ticket 81: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 82: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 83: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 84: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 85: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 86: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 87: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 88: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 89: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 90: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 91: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 92: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 93: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 94: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 95: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 96: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 97: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 98: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 99: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 100: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 101: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 102: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 103: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 104: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 105: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 106: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 107: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 108: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 109: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 110: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 111: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 112: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 113: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 114: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 115: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 116: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 117: i was charged twice for my subscription. this issue is urgent and needs immediate attention.,Billing,High
+ticket 118: my invoice contains an incorrect amount. this issue is urgent and needs immediate attention.,Billing,High
+ticket 119: i need a refund for my recent payment. this issue is urgent and needs immediate attention.,Billing,High
+ticket 120: my payment failed but money was deducted. this issue is urgent and needs immediate attention.,Billing,High
+ticket 121: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 122: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 123: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 124: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 125: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 126: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 127: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 128: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 129: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 130: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 131: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 132: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 133: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 134: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 135: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 136: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 137: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 138: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 139: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 140: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 141: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 142: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 143: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 144: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 145: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 146: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 147: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 148: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 149: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 150: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 151: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 152: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 153: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 154: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 155: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 156: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 157: the application crashes when i open it. this issue is not urgent.,Technical,Low
+ticket 158: i receive an error while uploading files. this issue is not urgent.,Technical,Low
+ticket 159: the website is loading very slowly. this issue is not urgent.,Technical,Low
+ticket 160: i cannot access the application features. this issue is not urgent.,Technical,Low
+ticket 161: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 162: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 163: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 164: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 165: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 166: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 167: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 168: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 169: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 170: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 171: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 172: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 173: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 174: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 175: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 176: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 177: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 178: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 179: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 180: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 181: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 182: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 183: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 184: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 185: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 186: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 187: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 188: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 189: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 190: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 191: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 192: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 193: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 194: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 195: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 196: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 197: the application crashes when i open it. please resolve this issue soon.,Technical,Medium
+ticket 198: i receive an error while uploading files. please resolve this issue soon.,Technical,Medium
+ticket 199: the website is loading very slowly. please resolve this issue soon.,Technical,Medium
+ticket 200: i cannot access the application features. please resolve this issue soon.,Technical,Medium
+ticket 201: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 202: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 203: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 204: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 205: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 206: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 207: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 208: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 209: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 210: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 211: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 212: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 213: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 214: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 215: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 216: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 217: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 218: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 219: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 220: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 221: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 222: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 223: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 224: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 225: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 226: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 227: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 228: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 229: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 230: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 231: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 232: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 233: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 234: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 235: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 236: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 237: the application crashes when i open it. this issue is urgent and needs immediate attention.,Technical,High
+ticket 238: i receive an error while uploading files. this issue is urgent and needs immediate attention.,Technical,High
+ticket 239: the website is loading very slowly. this issue is urgent and needs immediate attention.,Technical,High
+ticket 240: i cannot access the application features. this issue is urgent and needs immediate attention.,Technical,High
+ticket 241: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 242: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 243: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 244: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 245: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 246: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 247: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 248: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 249: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 250: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 251: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 252: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 253: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 254: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 255: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 256: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 257: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 258: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 259: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 260: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 261: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 262: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 263: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 264: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 265: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 266: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 267: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 268: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 269: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 270: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 271: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 272: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 273: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 274: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 275: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 276: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 277: i cannot log in to my account. this issue is not urgent.,Account,Low
+ticket 278: please help me reset my password. this issue is not urgent.,Account,Low
+ticket 279: i need to update my registered email. this issue is not urgent.,Account,Low
+ticket 280: my account has been locked unexpectedly. this issue is not urgent.,Account,Low
+ticket 281: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 282: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 283: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 284: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 285: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 286: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 287: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 288: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 289: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 290: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 291: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 292: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 293: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 294: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 295: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 296: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 297: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 298: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 299: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 300: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 301: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 302: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 303: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 304: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 305: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 306: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 307: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 308: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 309: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 310: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 311: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 312: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 313: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 314: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 315: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 316: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 317: i cannot log in to my account. please resolve this issue soon.,Account,Medium
+ticket 318: please help me reset my password. please resolve this issue soon.,Account,Medium
+ticket 319: i need to update my registered email. please resolve this issue soon.,Account,Medium
+ticket 320: my account has been locked unexpectedly. please resolve this issue soon.,Account,Medium
+ticket 321: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 322: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 323: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 324: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 325: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 326: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 327: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 328: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 329: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 330: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 331: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 332: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 333: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 334: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 335: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 336: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 337: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 338: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 339: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 340: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 341: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 342: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 343: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 344: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 345: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 346: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 347: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 348: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 349: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 350: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 351: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 352: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 353: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 354: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 355: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 356: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 357: i cannot log in to my account. this issue is urgent and needs immediate attention.,Account,High
+ticket 358: please help me reset my password. this issue is urgent and needs immediate attention.,Account,High
+ticket 359: i need to update my registered email. this issue is urgent and needs immediate attention.,Account,High
+ticket 360: my account has been locked unexpectedly. this issue is urgent and needs immediate attention.,Account,High
+ticket 361: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 362: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 363: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 364: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 365: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 366: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 367: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 368: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 369: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 370: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 371: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 372: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 373: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 374: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 375: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 376: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 377: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 378: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 379: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 380: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 381: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 382: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 383: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 384: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 385: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 386: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 387: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 388: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 389: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 390: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 391: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 392: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 393: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 394: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 395: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 396: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 397: my order has not been delivered. this issue is not urgent.,Delivery,Low
+ticket 398: the shipment is delayed. this issue is not urgent.,Delivery,Low
+ticket 399: i received the wrong delivery. this issue is not urgent.,Delivery,Low
+ticket 400: please provide an update on my order. this issue is not urgent.,Delivery,Low
+ticket 401: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 402: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 403: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 404: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 405: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 406: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 407: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 408: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 409: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 410: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 411: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 412: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 413: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 414: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 415: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 416: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 417: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 418: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 419: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 420: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 421: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 422: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 423: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 424: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 425: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 426: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 427: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 428: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 429: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 430: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 431: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 432: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 433: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 434: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 435: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 436: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 437: my order has not been delivered. please resolve this issue soon.,Delivery,Medium
+ticket 438: the shipment is delayed. please resolve this issue soon.,Delivery,Medium
+ticket 439: i received the wrong delivery. please resolve this issue soon.,Delivery,Medium
+ticket 440: please provide an update on my order. please resolve this issue soon.,Delivery,Medium
+ticket 441: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 442: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 443: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 444: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 445: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 446: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 447: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 448: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 449: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 450: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 451: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 452: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 453: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 454: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 455: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 456: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 457: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 458: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 459: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 460: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 461: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 462: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 463: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 464: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 465: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 466: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 467: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 468: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 469: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 470: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 471: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 472: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 473: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 474: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 475: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 476: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 477: my order has not been delivered. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 478: the shipment is delayed. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 479: i received the wrong delivery. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 480: please provide an update on my order. this issue is urgent and needs immediate attention.,Delivery,High
+ticket 481: the product is damaged. this issue is not urgent.,Product,Low
+ticket 482: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 483: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 484: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 485: the product is damaged. this issue is not urgent.,Product,Low
+ticket 486: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 487: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 488: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 489: the product is damaged. this issue is not urgent.,Product,Low
+ticket 490: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 491: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 492: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 493: the product is damaged. this issue is not urgent.,Product,Low
+ticket 494: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 495: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 496: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 497: the product is damaged. this issue is not urgent.,Product,Low
+ticket 498: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 499: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 500: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 501: the product is damaged. this issue is not urgent.,Product,Low
+ticket 502: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 503: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 504: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 505: the product is damaged. this issue is not urgent.,Product,Low
+ticket 506: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 507: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 508: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 509: the product is damaged. this issue is not urgent.,Product,Low
+ticket 510: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 511: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 512: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 513: the product is damaged. this issue is not urgent.,Product,Low
+ticket 514: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 515: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 516: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 517: the product is damaged. this issue is not urgent.,Product,Low
+ticket 518: a feature is not working as expected. this issue is not urgent.,Product,Low
+ticket 519: i received an incorrect product. this issue is not urgent.,Product,Low
+ticket 520: i need help understanding product features. this issue is not urgent.,Product,Low
+ticket 521: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 522: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 523: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 524: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 525: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 526: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 527: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 528: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 529: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 530: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 531: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 532: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 533: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 534: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 535: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 536: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 537: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 538: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 539: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 540: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 541: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 542: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 543: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 544: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 545: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 546: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 547: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 548: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 549: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 550: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 551: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 552: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 553: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 554: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 555: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 556: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 557: the product is damaged. please resolve this issue soon.,Product,Medium
+ticket 558: a feature is not working as expected. please resolve this issue soon.,Product,Medium
+ticket 559: i received an incorrect product. please resolve this issue soon.,Product,Medium
+ticket 560: i need help understanding product features. please resolve this issue soon.,Product,Medium
+ticket 561: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 562: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 563: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 564: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 565: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 566: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 567: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 568: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 569: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 570: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 571: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 572: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 573: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 574: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 575: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 576: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 577: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 578: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 579: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 580: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 581: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 582: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 583: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 584: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 585: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 586: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 587: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 588: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 589: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 590: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 591: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 592: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 593: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 594: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 595: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 596: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
+ticket 597: the product is damaged. this issue is urgent and needs immediate attention.,Product,High
+ticket 598: a feature is not working as expected. this issue is urgent and needs immediate attention.,Product,High
+ticket 599: i received an incorrect product. this issue is urgent and needs immediate attention.,Product,High
+ticket 600: i need help understanding product features. this issue is urgent and needs immediate attention.,Product,High
