@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+nlp_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# VS Code settings
+.vscode/
+training_output/
+.pytest_cache/
+__pycache__/
+distilbert_category_model/
